@@ -1,2 +1,7 @@
+package main
+// evil code
+import "fmt"
 
-evil code
+func main() {
+  fmt.print("Hello, World!")
+}
